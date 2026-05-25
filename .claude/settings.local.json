@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(& \"C:\\\\Users\\\\Dell Latitude 5430\\\\OneDrive\\\\Desktop\\\\BLUESTAG LIMITED\\\\business Projects\\\\hpg-chat\\\\.venv\\\\Scripts\\\\pip.exe\" install langchain langchain-community langchain-huggingface python-dotenv sentence-transformers chromadb huggingface-hub)",
+      "PowerShell(& \"C:\\\\Users\\\\Dell Latitude 5430\\\\OneDrive\\\\Desktop\\\\BLUESTAG LIMITED\\\\business Projects\\\\hpg-chat\\\\.venv\\\\Scripts\\\\python.exe\" -c \"from langchain_classic.chains import RetrievalQA; print\\('langchain_classic works'\\)\")",
+      "PowerShell(& \"C:\\\\Users\\\\Dell Latitude 5430\\\\OneDrive\\\\Desktop\\\\BLUESTAG LIMITED\\\\business Projects\\\\hpg-chat\\\\.venv\\\\Scripts\\\\python.exe\" -c \"from langchain_community.embeddings import HuggingFaceEmbeddings; print\\('embeddings ok'\\)\")",
+      "PowerShell(& \"C:\\\\Users\\\\Dell Latitude 5430\\\\OneDrive\\\\Desktop\\\\BLUESTAG LIMITED\\\\business Projects\\\\hpg-chat\\\\.venv\\\\Scripts\\\\python.exe\" -c \"from langchain_community.llms import HuggingFaceHub; print\\('HuggingFaceHub ok'\\)\")",
+      "PowerShell(& \"C:\\\\Users\\\\Dell Latitude 5430\\\\OneDrive\\\\Desktop\\\\BLUESTAG LIMITED\\\\business Projects\\\\hpg-chat\\\\.venv\\\\Scripts\\\\pip.exe\" install langchain-groq)",
+      "PowerShell(& \"C:\\\\Users\\\\Dell Latitude 5430\\\\OneDrive\\\\Desktop\\\\BLUESTAG LIMITED\\\\business Projects\\\\hpg-chat\\\\.venv\\\\Scripts\\\\pip.exe\" install plotly)",
+      "Bash(python -c \"from langchain_community.embeddings import HuggingFaceInferenceAPIEmbeddings; print\\('OK'\\)\")",
+      "Bash(python -c \"import app; print\\('OK — chain ready:', app._qa_chain is not None\\)\")",
+      "Bash(rsconnect deploy *)",
+      "Bash(python -c \"import app; print\\('OK — chain ready:', app._qa_chain is not None, '| files:', app._loaded_files\\)\")",
+      "Bash(Start-Sleep -Seconds 30)",
+      "Bash(Get-Content \"C:\\\\Users\\\\DELLLA~1\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-Dell-Latitude-5430-OneDrive-Desktop-BLUESTAG-LIMITED-business-Projects-hpg-chat\\\\70718df6-7458-4d42-9b37-53d79df5313a\\\\tasks\\\\b2qjhil8l.output\")",
+      "Bash(Select-Object -Last 20)",
+      "Bash(python -c ' *)",
+      "Bash(Select-String -NotMatch \"DeprecationWarning|ShinyDeprecationWarning|navbar_options\")"
+    ]
+  }
+}
